@@ -72,6 +72,13 @@ dependencies {
 
     // AWS S3
     implementation 'io.awspring.cloud:spring-cloud-aws-starter-s3'
+
+    //Redis
+    // Redis
+    implementation 'org.springframework.boot:spring-boot-starter-data-redis'
+
+    // (Optional) Embedded Redis (로컬 테스트용)
+    testImplementation 'it.ozimov:embedded-redis:0.7.2'
 }
 
 // REST Docs 스니펫 디렉토리 설정

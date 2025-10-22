@@ -12,7 +12,7 @@ import org.mockito.ArgumentCaptor;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
-import org.oneog.uppick.domain.auction.service.AuctionExternalServiceApi;
+import org.oneog.uppick.domain.auction.command.service.AuctionExternalServiceApi;
 import org.oneog.uppick.domain.product.dto.request.ProductRegisterRequest;
 import org.oneog.uppick.domain.product.entity.Product;
 import org.oneog.uppick.domain.product.mapper.ProductMapper;
