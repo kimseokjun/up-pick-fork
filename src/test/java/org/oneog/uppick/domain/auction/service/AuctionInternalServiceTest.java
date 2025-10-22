@@ -13,7 +13,7 @@ import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.oneog.uppick.common.exception.BusinessException;
-import org.oneog.uppick.domain.auction.dto.request.AuctionBidRequest;
+import org.oneog.uppick.domain.auction.command.dto.request.AuctionBidRequest;
 import org.oneog.uppick.domain.auction.entity.Auction;
 import org.oneog.uppick.domain.auction.entity.BiddingDetail;
 import org.oneog.uppick.domain.auction.enums.AuctionStatus;

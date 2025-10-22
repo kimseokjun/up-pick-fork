@@ -10,7 +10,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
-import org.oneog.uppick.domain.auction.dto.request.AuctionBidRequest;
+import org.oneog.uppick.domain.auction.command.dto.request.AuctionBidRequest;
 import org.oneog.uppick.domain.auction.service.AuctionInternalService;
 import org.oneog.uppick.support.RestDocsBase;
 import org.oneog.uppick.support.auth.WithMockAuthMember;
